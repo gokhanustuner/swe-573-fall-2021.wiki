@@ -7,7 +7,7 @@ This wiki will be weekly updated with the information of corresponding changes.
 * Research of Wikidata 
 * Creating the project infrastructure of our term project
 
-Elaborate notes regarding the topics above are as follows.
+Elaborate notes regarding the research topics above are as follows.
 
 ### Research of Git
 
@@ -18,3 +18,13 @@ Now, it's time to tell about the `staging area`. Staging area in Git is a draft 
 Via Git, we can simply collaborate with others. Setting a shared Git repository as remote repository, we can both pull commits from and push commits to this repository with others. The remote repository may be considered as a common pool of a team.
 
 ### Research of Wikidata
+
+Wikidata is a common data pool that aims to centralize some kind of general data. Using Wikidata, no individual update of data is needed on clients requesting to it in order to getting the common data that Wikidata contains.
+
+Wikidata stores the data as `items`. Additionally, there are statements containing the properties and their values. These statements belong to items. All items, properties, and values have a unique label. Labels for items and values start with `Q` while labels for properties start with `P`. To figure out, you can examine top 100 properties of Wikidata from the link below;
+
+[https://www.wikidata.org/wiki/Wikidata:Database_reports/List_of_properties/Top100](https://www.wikidata.org/wiki/Wikidata:Database_reports/List_of_properties/Top100)
+
+Finally, not only it is possible to perform CRUD operations on Wikidata via Wikibase API but also you can query Wikidata via its query interface. You can find further information at the link below;
+
+[https://www.mediawiki.org/wiki/Wikibase/API](https://www.mediawiki.org/wiki/Wikibase/API)

@@ -45,6 +45,8 @@ A Member is an object forming the community.
 
 The currency of the community is `hour`. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take a service and they earn hours when they present a service.
 
+* A new member should initially has 12 hours to take services.
+
 ## Community
 
 The community consists of members, their services, and events. Mutually presenting and taking services, members maintain their existence in the community.

@@ -14,6 +14,7 @@ A Service is an object created by a community member to provide other community 
 1. A service should have a weekly/monthly/one-time repetition term
 1. A service should have a content
 1. A service should have a member participation limit.
+1. A service should have a rate.
 
 ## Members
 

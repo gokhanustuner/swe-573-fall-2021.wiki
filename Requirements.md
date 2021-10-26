@@ -5,41 +5,41 @@ The requirements of the project were created as user stories.
 A Service is an object created by a community member to provide other community members.
 
 1. A service should have an owner, which is a member of the community.
-2. Service categories should be created by the service category entries of members
-3. A service should have a title
-4. A service should have a location
-5. A service should have a description
-6. A service should have duration
-7. Duration of a service should be based on hours
-8. A service should have a weekly/monthly/one-time repetition term
-9. A service should have a content
-10. A service should have a member participation limit.
+1. Service categories should be created by the service category entries of members
+1. A service should have a title
+1. A service should have a location
+1. A service should have a description
+1. A service should have duration
+1. Duration of a service should be based on hours
+1. A service should have a weekly/monthly/one-time repetition term
+1. A service should have a content
+1. A service should have a member participation limit.
 
 ## Members
 
 A Member is an object forming the community.
 
 1. A member must be a real person. 
-2. A member who has 50 hours to spend to take services should be blocked to give service.
-3. A member who obtains 12 hours consecutively should be blocked to give service.
-4. Members both having 50 hours and consecutively obtaining 12 hours have to take services at least 6 hours.
-5. Members consecutively taking services 12 hours have to give service/services at least 6 hours.
-6. A member should have a first name.
-7. A member should have a last name.
-8. A member should have a mobile phone number.
-9. A member should have personal characteristics.
-10. A member should have talents.
-11. Services searched but not found by members should be displayed on a board to whole members.
-12. Members should be able to follow each other.
-13. Members should be able to view a timeline of all events of members they follow.
-14. Members should be notified for the upcoming events they participate.
-15. Members should be able to follow each other.
-16. Members should be able to see their following and followers.
-17. Members should have a page, in which their services are represented.
-18. Members should be able to see the events published by the members they follow in a feed. 
-19. Members should be able to register by their email and password.
-20. Members should receive a verification email after registration.
-21. Members should be able to login by their email and password.
+1. A member who has 50 hours to spend to take services should be blocked to give service.
+1. A member who obtains 12 hours consecutively should be blocked to give service.
+1. Members both having 50 hours and consecutively obtaining 12 hours have to take services at least 6 hours.
+1. Members consecutively taking services 12 hours have to give service/services at least 6 hours.
+1. A member should have a first name.
+1. A member should have a last name.
+1. A member should have a mobile phone number.
+1. A member should have personal characteristics.
+1. A member should have talents.
+1. Services searched but not found by members should be displayed on a board to whole members.
+1. Members should be able to follow each other.
+1. Members should be able to view a timeline of all events of members they follow.
+1. Members should be notified for the upcoming events they participate.
+1. Members should be able to follow each other.
+1. Members should be able to see their following and followers.
+1. Members should have a page, in which their services are represented.
+1. Members should be able to see the events published by the members they follow in a feed. 
+1. Members should be able to register by their email and password.
+1. Members should receive a verification email after registration.
+1. Members should be able to login by their email and password.
 
 ## Currency
 

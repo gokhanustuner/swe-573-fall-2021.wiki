@@ -1,5 +1,3 @@
-# Requirements
-
 The requirements of the project were created as user stories.
 
 ## Services

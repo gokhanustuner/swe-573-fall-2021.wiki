@@ -40,6 +40,7 @@ A Member is an object forming the community.
 1. Members should be able to register by their email and password.
 1. Members should receive a verification email after registration.
 1. Members should be able to login by their email and password.
+1. Members should be able to rate the services of each other.
 
 ## Currency
 

@@ -2,7 +2,7 @@ The requirements of the project were created as user stories.
 
 ## Services
 
-A Service is an object created by a community member to present other community members.
+A Service is an object created by a community member to provide other community members.
 
 * A service should have an owner, which is a member of the community.
 * Service categories should be created by the service category entries of members
@@ -43,13 +43,13 @@ A Member is an object forming the community.
 
 ## Currency
 
-The currency of the community is `hour`. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take a service and they earn hours when they present a service.
+The currency of the community is `hour`. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take a service and they earn hours when they provide a service.
 
 * A new member should initially has 12 hours to take services.
 
 ## Community
 
-The community consists of members, their services, and events. Mutually presenting and taking services, members maintain their existence in the community.
+The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.
 
 * Community system should compensate the half amount of the service cost for members who attend a newcomers first two services.
 

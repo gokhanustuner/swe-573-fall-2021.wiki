@@ -5,6 +5,8 @@
     1. [Services](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#services)
     1. [Events](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#events)
     1. [Members](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#members)
+    1. [Guests](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Requirements---1st-Complete-Version/_edit#guests)
+    1. [Badges](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Requirements---1st-Complete-Version/_edit#badges)
     1. [Member Communication](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#member-communication)
     1. [Currency](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#currency)
     1. [Community](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#community)
@@ -108,11 +110,24 @@ A Member is an object forming the community.
 1. Members shall be able to leave requests for services they could not find before.
 1. Members shall be able to see not found services.
 1. Members shall be able to be notified once a service they could not find has been created.
-
-## Member Communication
-
 1. Members shall be able to send messages to each other via the application.
 1. Members shall be able to send emails to each other via the application.
+
+## Guests
+
+1. Guests shall be able to see the most popular upcoming public events.
+1. Guests shall not be able to see members participating in the events.
+1. Guests shall not be able to attend public events accepting limited members.
+1. Guests shall not be able to officially attend public events accepting unlimited people.
+1. Guests shall be able to search for services, events, members, locations.
+1. Guests shall see registration advice to the application.
+
+## Badges
+
+1. Badges shall consist of `Master Event Organizer`, `Great Mentor for Novices`, `Great Service Provider`.
+1. `Master Event Organizer` badge shall be deserved after organizing 30+ events.
+1. `Great Mentor for Novices` badge shall be deserved after taking 10+ services from novice members.
+1. `Great Service Provider` badge shall be deserved after giving 30+ services and having reputation points 4/5.
 
 ## Currency
 

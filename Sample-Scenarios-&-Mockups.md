@@ -1,16 +1,8 @@
 # Table of Contents
-1. [Abstract](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#abstract)
-1. [Methodology](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#methodology)
-1. [Requirements](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#requirements)
-    1. [Services](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#services)
-    1. [Events](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#events)
-    1. [Members](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#members)
-    1. [Guests](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Requirements---1st-Complete-Version/_edit#guests)
-    1. [Badges](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Requirements---1st-Complete-Version/_edit#badges)
-    1. [Member Communication](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#member-communication)
-    1. [Currency](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#currency)
-    1. [Community](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#community)
-    1. [Search](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/_new#search)
+1. [Abstract](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#abstract)
+1. [Methodology](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#methodology)
+1. [Scenarios](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#scenarios)
+    1. [Guest Registration, A Novice Member](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#guest-registration-a-novice-member)
 
 # Abstract
 

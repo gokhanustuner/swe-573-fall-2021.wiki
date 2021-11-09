@@ -18,7 +18,7 @@ Along with the document, the scenarios are classified under the application func
 
 # Scenarios
 
-## Guest Registration, A Novice Member
+## Guest Registration of Jessica Summers, A Novice Member
 
 1. Jessica Summers opens the app in her browser and she views the upcoming and the most popular public events.
 1. About 10 seconds after she landed the app, Jessica Summers see a pop-up suggesting signing up, telling her she can benefit from the advantage of being a member of the community.
@@ -27,14 +27,38 @@ Along with the document, the scenarios are classified under the application func
 1. Jessica Summers enjoys the concept of the event. She takes a look into the event location and Bingo!!! The event is in London, and as you guess, Jessica Summers lives in London!
 1. Jessica Summers additionally takes a look into the date and time of the event. As Jessica Summers is off on weekends, she is wishing that event is a weekend event. Yes! The event is on Saturday, 6th November 2021. The event starts at 01:00 PM; However, the end-time is unknown. This is not a big deal for Jessica, as she is already off on Sunday.
 1. Allowed participants count section in the event's detail attracted Jessica Summers' attention. Max participant count is 150. Jessica immediately saw the "Available participants count" section nearby the "Allowed participants count" section. There are still 43 "Remaining participants" available. Attending the event does not entail the event creator's approval. It is expressed in the "Type of the attendance" section as "First come first serve".
-1. Jessica Summers really likes this event. She presses on the "Attend" button; however, she cannot. The same pop-up that she see after 10 seconds she landed the application first is shown to Jessica.
+1. Jessica Summers likes this event. She presses on the "Attend" button; however, she cannot. The same pop-up that she see after 10 seconds she landed the application first is shown to Jessica.
 1. This time, Jessica determines to register the application. Jessica clicks on the "Sign up" button on the pop-up.
 1. Jessica Summers is redirected to the Sign-Up page when she clicks on the "Sign Up" button.
 1. On the Sign-Up page, there is a sign-up form consisting of first name, last name, short bio, talents, birthdate, and email.
 1. Jessica Summers enters her information into these inputs and clicks the "Sign up" button.
 1. Jessica signs up successfully and is redirected to her main feed.
 
+### Mockups
 ![Main Feed](https://upload.wikimedia.org/wikipedia/commons/0/00/Community-Main-Feed-For-Guests.png)![Community Pop-Up 1 for Guests](https://upload.wikimedia.org/wikipedia/commons/5/5f/Community-Pop-Up-1-For-Guests.png)
 ![Community Event Detail Page for Guests](https://upload.wikimedia.org/wikipedia/commons/1/1d/Community-Event-Detail-Page-For-Guests.png)
 ![Community Pop-Up 2 for Guests](https://upload.wikimedia.org/wikipedia/commons/e/ed/Community-Pop-Up-2-For-Guests.png)
 ![Sign Up Form for Guests](https://upload.wikimedia.org/wikipedia/commons/9/92/Community-Sign-Up-Form-For-Guests.png)
+
+## Jessica Summers Become a Member and Participates In the Aaron Lambert's Halloween Party!
+
+1. After Jessica's signing up to the Community, she is redirected to the event detail that she attempted to participate in, but she could not
+because she was not a member. She will try to attend again.
+1. As the "Traditional Halloween Party in London" event is a "First come first serve" event, Jessica is directly accepted as a participant of the event once she clicks on the "Attend" button.
+1. Since the "Traditional Halloween Party in London" is a public event with limited attendees, a pop-up containing a simple request from Jessica is shown to her. It simply says that "Since this is a public event with limited participants, please cancel your participation if you think that you will not be able to attend due to any reason to provide an effective participation availability for the members of Community."
+1. Meanwhile, Aaron Lambert receives a notification telling Jessica Summers' attendance at the event. He wonders the details about her and takes a brief look at her member profile in Community.
+1. In addition, Aaron Lambert checks the complete participants' list. He gets information regarding the people attending his event and the remaining participant count.
+1. Jessica Summers checks her monthly timeline and she can see that the "Traditional Halloween Party in London" has been scheduled on her timeline.
+
+### Mockups
+_Will be shown here..._
+
+## Jessica Summers Searches for an Event Requiring Event Organizer's Approval in New York and She Attends It
+1. After Jessica Summers attended the "Traditional Halloween Party in London", she actively kept on employing the Community application. She has an upcoming excursion to New York that is related to her business. She, therefore, wanted to perform a location-based search on the application to find exclusive events accepting only members related to the event's concept as participants in terms of their talents and personal characteristics.
+1. Jessica opens the main feed of the application and she starts to write "New York" into the search bar existing at the middle-top of the screen.
+1. Jessica sees some suggestions containing locations, events containing the word New York or in the New York location, people around New York.
+1. Jessica clicks on the New York under the location section and she is redirected to a screen that lists the events in New York.
+1. She filters the events by type. She selects only the events requiring the event organizer's approval.
+
+### Mockups
+_Will be shown here..._

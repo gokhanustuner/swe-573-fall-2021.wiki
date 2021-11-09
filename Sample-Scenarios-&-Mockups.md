@@ -2,7 +2,12 @@
 1. [Abstract](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#abstract)
 1. [Methodology](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#methodology)
 1. [Scenarios](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#scenarios)
-    1. [Guest Registration, A Novice Member](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#guest-registration-a-novice-member)
+    1. [Guest Registration of Jessica Summers, A Novice Member](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#guest-registration-a-novice-member)
+        1. [Mockups](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#mockups)
+    1. [Jessica Summers Become a Member and Participates In the Aaron Lambert's Halloween Party!](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#jessica-summers-become-a-member-and-participates-in-the-aaron-lamberts-halloween-party)
+        1. [Mockups](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#mockups-1)
+    1. [Jessica Summers Searches for an Event Requiring Event Organizer's Approval in New York and She Attends It](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#jessica-summers-searches-for-an-event-requiring-event-organizers-approval-in-new-york-and-she-attends-it)
+        1. [Mockups](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#mockups-2)
 
 # Abstract
 

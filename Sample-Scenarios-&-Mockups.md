@@ -2,7 +2,7 @@
 1. [Abstract](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#abstract)
 1. [Methodology](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#methodology)
 1. [Scenarios](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#scenarios)
-    1. [Guest Registration of Jessica Summers, A Novice Member](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#guest-registration-a-novice-member)
+    1. [Guest Registration of Jessica Summers, A Novice Member](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#guest-registration-of-jessica-summers-a-novice-member)
         1. [Mockups](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#mockups)
     1. [Jessica Summers Become a Member and Participates In the Aaron Lambert's Halloween Party!](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#jessica-summers-become-a-member-and-participates-in-the-aaron-lamberts-halloween-party)
         1. [Mockups](https://github.com/gokhanustuner/swe-573-fall-2021/wiki/Sample-Scenarios-&-Mockups#mockups-1)
